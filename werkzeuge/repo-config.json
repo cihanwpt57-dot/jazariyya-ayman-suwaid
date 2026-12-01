@@ -1,0 +1,9 @@
+{
+ "src": "C:\\Users\\cihan\\whisper\\jazariyya\\transkripte",
+ "out": "C:\\Users\\cihan\\whisper\\jazariyya\\repo",
+ "reihe": "شرح متن الجزرية في علم التجويد (Erläuterung der Muqaddima al-Jazariyya)",
+ "sprecher": "الدكتور أيمن رشدي سويد (Dr. Ayman Rushdi Suwaid)",
+ "sprache": "ar",
+ "gruppe": 10,
+ "titel_weg": "^[٠-٩0-9]*\\s*شرح (متن|المقدمة) الجزرية( في علم التجويد)?\\s*[-–]?\\s*(للدكتور|الدكتور|د\\.)\\s*أيمن سويد\\s*[-–]\\s*"
+}

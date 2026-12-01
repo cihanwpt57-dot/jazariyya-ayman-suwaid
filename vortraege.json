@@ -1,0 +1,731 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "مقدمة عن علم التجويد",
+  "video_id": "PCY8nfiCVtI",
+  "dauer_s": 2819,
+  "datei": "vortraege/001-vortrag.md",
+  "rohdaten": "rohdaten/001-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "التعريف بالإمام محمد بن الجزري",
+  "video_id": "dEvSyaG59Qk",
+  "dauer_s": 1128,
+  "datei": "vortraege/002-vortrag.md",
+  "rohdaten": "rohdaten/002-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "معنى الحمد",
+  "video_id": "Ff-5WbiWa5Q",
+  "dauer_s": 1618,
+  "datei": "vortraege/003-vortrag.md",
+  "rohdaten": "rohdaten/003-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "التعريف بآل النبي صلى الله عليه وسلم",
+  "video_id": "MhMo4AIzHTU",
+  "dauer_s": 2841,
+  "datei": "vortraege/004-vortrag.md",
+  "rohdaten": "rohdaten/004-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "الحروف العربية",
+  "video_id": "o4rdrDJZ-NQ",
+  "dauer_s": 2387,
+  "datei": "vortraege/005-vortrag.md",
+  "rohdaten": "rohdaten/005-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "مخارج الحروف ١ - المخارج الرئيسة للحروف العربية",
+  "video_id": "0kxBdToOt-g",
+  "dauer_s": 1079,
+  "datei": "vortraege/006-vortrag.md",
+  "rohdaten": "rohdaten/006-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "مخارج الحروف ٢ - مخرج الجوف ومخرج الحلق",
+  "video_id": "MYl0V_ubRXg",
+  "dauer_s": 1935,
+  "datei": "vortraege/007-vortrag.md",
+  "rohdaten": "rohdaten/007-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "مخارج الحروف ٣ - مخرج الحلق (٢) - مخرج اللسان (١)",
+  "video_id": "yuHUvaWCdCo",
+  "dauer_s": 1619,
+  "datei": "vortraege/008-vortrag.md",
+  "rohdaten": "rohdaten/008-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "مخارج الحروف ٤ - مخرج اللسان ٢： حافة اللسان ل، طرف اللسان ن&ر",
+  "video_id": "UtBpOi2My-Q",
+  "dauer_s": 1524,
+  "datei": "vortraege/009-vortrag.md",
+  "rohdaten": "rohdaten/009-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "مخارج الحروف ٥ - مخرج اللسان (٣) - مخرج الشفة - مخرج الغنة",
+  "video_id": "EBu4KzOWyUE",
+  "dauer_s": 2005,
+  "datei": "vortraege/010-vortrag.md",
+  "rohdaten": "rohdaten/010-vortrag.json",
+  "sammeldatei": "lesen/001-010.md"
+ },
+ {
+  "playlist_nr": 11,
+  "titel": "صفات الحروف (١) - الحروف العربية من حيث الهمس والجهر",
+  "video_id": "zei4wGkt-Gk",
+  "dauer_s": 1524,
+  "datei": "vortraege/011-vortrag.md",
+  "rohdaten": "rohdaten/011-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 12,
+  "titel": "صفات الحروف(٢) - الحروف العربية من حيث الشدة والرخاوة والبينية",
+  "video_id": "GWclwx9S8Pc",
+  "dauer_s": 1720,
+  "datei": "vortraege/012-vortrag.md",
+  "rohdaten": "rohdaten/012-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 13,
+  "titel": "صفات الحروف (٣) - قياس أزمنة الحروف الصحيحة",
+  "video_id": "7XVL3r9dPyw",
+  "dauer_s": 1852,
+  "datei": "vortraege/013-vortrag.md",
+  "rohdaten": "rohdaten/013-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 14,
+  "titel": "صفات الحروف (٤) - الاستعلاء والاستفال، الإطباق والانفتاح",
+  "video_id": "2xD-0AJ4vto",
+  "dauer_s": 1586,
+  "datei": "vortraege/014-vortrag.md",
+  "rohdaten": "rohdaten/014-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 15,
+  "titel": "صفات الحروف (٥) - الصفير، القلقلة (١)",
+  "video_id": "xYtcdVTbK6U",
+  "dauer_s": 1992,
+  "datei": "vortraege/015-vortrag.md",
+  "rohdaten": "rohdaten/015-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 16,
+  "titel": "صفات الحروف (٦) - القلقلة (٢)",
+  "video_id": "Il7RZbUV1OI",
+  "dauer_s": 2127,
+  "datei": "vortraege/016-vortrag.md",
+  "rohdaten": "rohdaten/016-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 17,
+  "titel": "صفات الحروف (٧) - اللين، الانحراف، التكرير",
+  "video_id": "aPisR92Zngs",
+  "dauer_s": 2170,
+  "datei": "vortraege/017-vortrag.md",
+  "rohdaten": "rohdaten/017-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 18,
+  "titel": "صفات الحروف (٨) - التفشي، الاستطالة، الغنة من حيث كونها صفة",
+  "video_id": "Pwtjh_O5Bi0",
+  "dauer_s": 2452,
+  "datei": "vortraege/018-vortrag.md",
+  "rohdaten": "rohdaten/018-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 19,
+  "titel": "باب التجويد - حكم الالتزام بالتجويد",
+  "video_id": "DRBwyYTOric",
+  "dauer_s": 2214,
+  "datei": "vortraege/019-vortrag.md",
+  "rohdaten": "rohdaten/019-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 20,
+  "titel": "باب التجويد：اللحن، مراحل تدوين القرآن الكريم",
+  "video_id": "E3ztOwiYmZ4",
+  "dauer_s": 2226,
+  "datei": "vortraege/020-vortrag.md",
+  "rohdaten": "rohdaten/020-vortrag.json",
+  "sammeldatei": "lesen/011-020.md"
+ },
+ {
+  "playlist_nr": 21,
+  "titel": "مراحل تدوين القرآن الكريم (٢)",
+  "video_id": "dlxTN1iFark",
+  "dauer_s": 2461,
+  "datei": "vortraege/021-vortrag.md",
+  "rohdaten": "rohdaten/021-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 22,
+  "titel": "النقل الصوتي للقرآن الكريم",
+  "video_id": "1lzluU1POt4",
+  "dauer_s": 2707,
+  "datei": "vortraege/022-vortrag.md",
+  "rohdaten": "rohdaten/022-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 23,
+  "titel": "أحد الأسانيد المتصلة، سرعات التلاوة",
+  "video_id": "NwcMNOPT4nk",
+  "dauer_s": 2955,
+  "datei": "vortraege/023-vortrag.md",
+  "rohdaten": "rohdaten/023-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 24,
+  "titel": "ختام باب التجويد",
+  "video_id": "hUotr2CevkQ",
+  "dauer_s": 2909,
+  "datei": "vortraege/024-vortrag.md",
+  "rohdaten": "rohdaten/024-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 25,
+  "titel": "حكم قراءة القرآن بالألحان (1)",
+  "video_id": "Yuh3-HPY_tQ",
+  "dauer_s": 3755,
+  "datei": "vortraege/025-1.md",
+  "rohdaten": "rohdaten/025-1.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 26,
+  "titel": "منع السلف للقراءة بالألحان",
+  "video_id": "x7iaVS7VZLc",
+  "dauer_s": 3590,
+  "datei": "vortraege/026-vortrag.md",
+  "rohdaten": "rohdaten/026-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 27,
+  "titel": "باب في ذكر بعض التنبيهات (1)",
+  "video_id": "PRgWwxG2s9U",
+  "dauer_s": 2950,
+  "datei": "vortraege/027-1.md",
+  "rohdaten": "rohdaten/027-1.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 28,
+  "titel": "باب في ذكر بعض التنبيهات (2)",
+  "video_id": "NYqQwN-TVMA",
+  "dauer_s": 3420,
+  "datei": "vortraege/028-2.md",
+  "rohdaten": "rohdaten/028-2.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 29,
+  "titel": "أحكام الراءات (الراء من حيث التفخيم والترقيق)",
+  "video_id": "lO6py6bEY9A",
+  "dauer_s": 3666,
+  "datei": "vortraege/029-vortrag.md",
+  "rohdaten": "rohdaten/029-vortrag.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 30,
+  "titel": "باب اللامات وأحكام متفرقة (1)",
+  "video_id": "oV7b4k0WYEI",
+  "dauer_s": 3443,
+  "datei": "vortraege/030-1.md",
+  "rohdaten": "rohdaten/030-1.json",
+  "sammeldatei": "lesen/021-030.md"
+ },
+ {
+  "playlist_nr": 31,
+  "titel": "حروف الاستعلاء (2)",
+  "video_id": "Iugrf99B0Us",
+  "dauer_s": 2870,
+  "datei": "vortraege/031-2.md",
+  "rohdaten": "rohdaten/031-2.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 32,
+  "titel": "الحرفان الملتقيان (1)",
+  "video_id": "tv-GHUmrzek",
+  "dauer_s": 2990,
+  "datei": "vortraege/032-1.md",
+  "rohdaten": "rohdaten/032-1.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 33,
+  "titel": "الحرفان الملتقيان (2)： المتماثلان والمتجانسان",
+  "video_id": "pV56dzuu_i8",
+  "dauer_s": 2759,
+  "datei": "vortraege/033-2.md",
+  "rohdaten": "rohdaten/033-2.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 34,
+  "titel": "الحرفان الملتقيان (٣) - المتقاربان",
+  "video_id": "O56oHPZfH20",
+  "dauer_s": 2597,
+  "datei": "vortraege/034-vortrag.md",
+  "rohdaten": "rohdaten/034-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 35,
+  "titel": "باب الضاد والظاء (١)",
+  "video_id": "W-2dXUD6l98",
+  "dauer_s": 2447,
+  "datei": "vortraege/035-vortrag.md",
+  "rohdaten": "rohdaten/035-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 36,
+  "titel": "باب الضاد والظاء (٢)",
+  "video_id": "yqvizExePmo",
+  "dauer_s": 2387,
+  "datei": "vortraege/036-vortrag.md",
+  "rohdaten": "rohdaten/036-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 37,
+  "titel": "باب الضاد والظاء (٣)",
+  "video_id": "dAHE-OxiA3k",
+  "dauer_s": 2300,
+  "datei": "vortraege/037-vortrag.md",
+  "rohdaten": "rohdaten/037-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 38,
+  "titel": "باب النون والميم المشددتين والميم الساكنة (١)",
+  "video_id": "EtftzJnf7bE",
+  "dauer_s": 2590,
+  "datei": "vortraege/038-vortrag.md",
+  "rohdaten": "rohdaten/038-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 39,
+  "titel": "أحكام الميم الساكنة (٢) - باب النون الساكنة والتنوين",
+  "video_id": "T0E8plHnVq4",
+  "dauer_s": 2463,
+  "datei": "vortraege/039-vortrag.md",
+  "rohdaten": "rohdaten/039-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 40,
+  "titel": "باب النون الساكنة والتنوين (٢)： الإظهار الحلقي - الإدغام",
+  "video_id": "5KX-vHe4xIo",
+  "dauer_s": 3013,
+  "datei": "vortraege/040-vortrag.md",
+  "rohdaten": "rohdaten/040-vortrag.json",
+  "sammeldatei": "lesen/031-040.md"
+ },
+ {
+  "playlist_nr": 41,
+  "titel": "باب النون الساكنة والتنوين (٣)： الإدغام (٢) - القلب",
+  "video_id": "Q4sVYP9pmgo",
+  "dauer_s": 3005,
+  "datei": "vortraege/041-vortrag.md",
+  "rohdaten": "rohdaten/041-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 42,
+  "titel": "باب النون الساكنة والتنوين (٤)： الإخفاء",
+  "video_id": "wrBUMClopeY",
+  "dauer_s": 2840,
+  "datei": "vortraege/042-vortrag.md",
+  "rohdaten": "rohdaten/042-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 43,
+  "titel": "باب النون الساكنة والتنوين (٥)： الإخفاء (٢)",
+  "video_id": "IXqVloZcKB8",
+  "dauer_s": 3154,
+  "datei": "vortraege/043-vortrag.md",
+  "rohdaten": "rohdaten/043-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 44,
+  "titel": "باب المد (١)",
+  "video_id": "mQBemuLPDTk",
+  "dauer_s": 2625,
+  "datei": "vortraege/044-vortrag.md",
+  "rohdaten": "rohdaten/044-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 45,
+  "titel": "باب المد (٢)： المد الطبيعي، مد البدل",
+  "video_id": "R_F88YgKagw",
+  "dauer_s": 2388,
+  "datei": "vortraege/045-vortrag.md",
+  "rohdaten": "rohdaten/045-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 46,
+  "titel": "باب المد (٣)： مد العِوض، مد الصلة",
+  "video_id": "R-2W8OBtLTk",
+  "dauer_s": 1984,
+  "datei": "vortraege/046-vortrag.md",
+  "rohdaten": "rohdaten/046-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 47,
+  "titel": "باب المد (٤)： مد الصلة (٢)",
+  "video_id": "-7VBI_T5jEw",
+  "dauer_s": 2325,
+  "datei": "vortraege/047-vortrag.md",
+  "rohdaten": "rohdaten/047-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 48,
+  "titel": "باب المد (٥)： المد اللازم",
+  "video_id": "30pQgOzbFso",
+  "dauer_s": 2470,
+  "datei": "vortraege/048-vortrag.md",
+  "rohdaten": "rohdaten/048-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 49,
+  "titel": "باب المد (٦)： المدود في الحروف المقطعة، المد الواجب المتصل",
+  "video_id": "lGap8X9CPyQ",
+  "dauer_s": 2813,
+  "datei": "vortraege/049-vortrag.md",
+  "rohdaten": "rohdaten/049-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 50,
+  "titel": "باب المد (٧)： المد الجائز المنفصل",
+  "video_id": "C_c4w9wbyHY",
+  "dauer_s": 1725,
+  "datei": "vortraege/050-vortrag.md",
+  "rohdaten": "rohdaten/050-vortrag.json",
+  "sammeldatei": "lesen/041-050.md"
+ },
+ {
+  "playlist_nr": 51,
+  "titel": "باب المد (٨)： مد الصلة الكبري، المد العارض للسكون",
+  "video_id": "I1gEk6mwWcY",
+  "dauer_s": 1503,
+  "datei": "vortraege/051-vortrag.md",
+  "rohdaten": "rohdaten/051-vortrag.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 52,
+  "titel": "باب المد (٩)： مد اللين",
+  "video_id": "rKbarUGIVGg",
+  "dauer_s": 1389,
+  "datei": "vortraege/052-vortrag.md",
+  "rohdaten": "rohdaten/052-vortrag.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 53,
+  "titel": "باب المد (١٠)： أخطاء تقع عند نطق أحرف المد",
+  "video_id": "KHwxF5k3mSU",
+  "dauer_s": 1807,
+  "datei": "vortraege/053-vortrag.md",
+  "rohdaten": "rohdaten/053-vortrag.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 54,
+  "titel": "باب المد (١١)： قاعدة أقوى السببين",
+  "video_id": "EKDG81ILS-w",
+  "dauer_s": 2346,
+  "datei": "vortraege/054-vortrag.md",
+  "rohdaten": "rohdaten/054-vortrag.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 55,
+  "titel": "باب المد (١٢) ： قاعدة أقوى السببين (٢)",
+  "video_id": "HdFuNU9zcxw",
+  "dauer_s": 2846,
+  "datei": "vortraege/055-vortrag.md",
+  "rohdaten": "rohdaten/055-vortrag.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 56,
+  "titel": "إتمام الحركات",
+  "video_id": "cRFDbrURmFs",
+  "dauer_s": 2890,
+  "datei": "vortraege/056-vortrag.md",
+  "rohdaten": "rohdaten/056-vortrag.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 57,
+  "titel": "لقاء مفتوح",
+  "video_id": "D9r6v9cj-Wg",
+  "dauer_s": 1255,
+  "datei": "vortraege/057-vortrag.md",
+  "rohdaten": "rohdaten/057-vortrag.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 58,
+  "titel": "الوقف والابتداء (١)- أنواع الوقف فى القرآن الكريم",
+  "video_id": "17_T8Q98g28",
+  "dauer_s": 2868,
+  "datei": "vortraege/058-vortrag.md",
+  "rohdaten": "rohdaten/058-vortrag.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 59,
+  "titel": "الوقف والابتداء (٢)- أنواع الوقف الجائز",
+  "video_id": "mL7jqK2SJkI",
+  "dauer_s": 1838,
+  "datei": "vortraege/059-vortrag.md",
+  "rohdaten": "rohdaten/059-vortrag.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 60,
+  "titel": "الحلقة الستون ： الوقف والابتداء (٣)- الوقف القبيح",
+  "video_id": "hIOsFcgOIxE",
+  "dauer_s": 2198,
+  "datei": "vortraege/060-vortrag.md",
+  "rohdaten": "rohdaten/060-vortrag.json",
+  "sammeldatei": "lesen/051-060.md"
+ },
+ {
+  "playlist_nr": 61,
+  "titel": "الوقف والابتداء (٤)- علامات الوقف فى المصحف الشريف",
+  "video_id": "9tBlToK-2wE",
+  "dauer_s": 1592,
+  "datei": "vortraege/061-vortrag.md",
+  "rohdaten": "rohdaten/061-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 62,
+  "titel": "الوقف والابتداء (٥)- قاعدة حفص في الوقف الاختبارى أو الاضطراري",
+  "video_id": "mW_9VqZv8pE",
+  "dauer_s": 2391,
+  "datei": "vortraege/062-vortrag.md",
+  "rohdaten": "rohdaten/062-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 63,
+  "titel": "الوقف والابتداء (٦)- قاعدة حفص في الوقف الاختباري أو الاضطراري",
+  "video_id": "XJmX9jswppw",
+  "dauer_s": 1930,
+  "datei": "vortraege/063-vortrag.md",
+  "rohdaten": "rohdaten/063-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 64,
+  "titel": "الوقف والابتداء (٧)- السكتتان الجائزتان، الأوجه بين الأنفال والتوبة",
+  "video_id": "wGZWXJ9LvHs",
+  "dauer_s": 1113,
+  "datei": "vortraege/064-vortrag.md",
+  "rohdaten": "rohdaten/064-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 65,
+  "titel": "الوقف والابتداء (٨)- أنواع الابتداء بتلاوة القرآن الكريم",
+  "video_id": "wpc0q7jTOKw",
+  "dauer_s": 1782,
+  "datei": "vortraege/065-vortrag.md",
+  "rohdaten": "rohdaten/065-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 66,
+  "titel": "الوقف والابتداء (٩)- أمثلة على الابتداء الاختبارى",
+  "video_id": "yLrvdso1IQo",
+  "dauer_s": 1263,
+  "datei": "vortraege/066-vortrag.md",
+  "rohdaten": "rohdaten/066-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 67,
+  "titel": "باب المقطوع والموصول (١)",
+  "video_id": "fDJsGqCyF0Q",
+  "dauer_s": 2157,
+  "datei": "vortraege/067-vortrag.md",
+  "rohdaten": "rohdaten/067-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 68,
+  "titel": "باب المقطوع والموصول (٢)",
+  "video_id": "v-u6RcawbzU",
+  "dauer_s": 1405,
+  "datei": "vortraege/068-vortrag.md",
+  "rohdaten": "rohdaten/068-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 69,
+  "titel": "باب المقطوع والموصول (٣)",
+  "video_id": "7Uox5HuCfEQ",
+  "dauer_s": 1230,
+  "datei": "vortraege/069-vortrag.md",
+  "rohdaten": "rohdaten/069-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 70,
+  "titel": "باب المقطوع والموصول (٤)",
+  "video_id": "XsGzv01Fquc",
+  "dauer_s": 1578,
+  "datei": "vortraege/070-vortrag.md",
+  "rohdaten": "rohdaten/070-vortrag.json",
+  "sammeldatei": "lesen/061-070.md"
+ },
+ {
+  "playlist_nr": 71,
+  "titel": "باب المقطوع والموصول (٥)",
+  "video_id": "988-1LfQTR0",
+  "dauer_s": 1881,
+  "datei": "vortraege/071-vortrag.md",
+  "rohdaten": "rohdaten/071-vortrag.json",
+  "sammeldatei": "lesen/071-080.md"
+ },
+ {
+  "playlist_nr": 72,
+  "titel": "باب التاءات (١)",
+  "video_id": "cbS6kihwP28",
+  "dauer_s": 1902,
+  "datei": "vortraege/072-vortrag.md",
+  "rohdaten": "rohdaten/072-vortrag.json",
+  "sammeldatei": "lesen/071-080.md"
+ },
+ {
+  "playlist_nr": 73,
+  "titel": "باب التاءات (٢)",
+  "video_id": "As3MAHR5IeI",
+  "dauer_s": 2166,
+  "datei": "vortraege/073-vortrag.md",
+  "rohdaten": "rohdaten/073-vortrag.json",
+  "sammeldatei": "lesen/071-080.md"
+ },
+ {
+  "playlist_nr": 74,
+  "titel": "همزة الوصل",
+  "video_id": "0KUCK1zZLCA",
+  "dauer_s": 2369,
+  "datei": "vortraege/074-vortrag.md",
+  "rohdaten": "rohdaten/074-vortrag.json",
+  "sammeldatei": "lesen/071-080.md"
+ },
+ {
+  "playlist_nr": 75,
+  "titel": "همزة القطع",
+  "video_id": "Xwshfg6Lp8E",
+  "dauer_s": 2451,
+  "datei": "vortraege/075-vortrag.md",
+  "rohdaten": "rohdaten/075-vortrag.json",
+  "sammeldatei": "lesen/071-080.md"
+ },
+ {
+  "playlist_nr": 76,
+  "titel": "باب الوقف على أواخر الكلم (١)",
+  "video_id": "bS1oRoBNG74",
+  "dauer_s": 2563,
+  "datei": "vortraege/076-vortrag.md",
+  "rohdaten": "rohdaten/076-vortrag.json",
+  "sammeldatei": "lesen/071-080.md"
+ },
+ {
+  "playlist_nr": 77,
+  "titel": "باب الوقف على أواخر الكلم (٢)",
+  "video_id": "VRxitI5PUzQ",
+  "dauer_s": 2194,
+  "datei": "vortraege/077-vortrag.md",
+  "rohdaten": "rohdaten/077-vortrag.json",
+  "sammeldatei": "lesen/071-080.md"
+ },
+ {
+  "playlist_nr": 78,
+  "titel": "منظومة متن الجزية (١)",
+  "video_id": "g2JmcLoWcA0",
+  "dauer_s": 621,
+  "datei": "vortraege/078-vortrag.md",
+  "rohdaten": "rohdaten/078-vortrag.json",
+  "sammeldatei": "lesen/071-080.md"
+ },
+ {
+  "playlist_nr": 79,
+  "titel": "منظومة متن الجزية (٢)",
+  "video_id": "_elY6L26Us8",
+  "dauer_s": 1679,
+  "datei": "vortraege/079-vortrag.md",
+  "rohdaten": "rohdaten/079-vortrag.json",
+  "sammeldatei": "lesen/071-080.md"
+ },
+ {
+  "playlist_nr": 80,
+  "titel": "منظومة متن الجزية كاملة فيديو للدكتور أيمن رشدي سويد",
+  "video_id": "7m828O0i6AA",
+  "dauer_s": 840,
+  "datei": "vortraege/080-vortrag.md",
+  "rohdaten": "rohdaten/080-vortrag.json",
+  "sammeldatei": "lesen/071-080.md"
+ },
+ {
+  "playlist_nr": 81,
+  "titel": "خاتمة المقدمة الجزية - الحلقة الأخيرة",
+  "video_id": "mdZpoHyLxeU",
+  "dauer_s": 1592,
+  "datei": "vortraege/081-vortrag.md",
+  "rohdaten": "rohdaten/081-vortrag.json",
+  "sammeldatei": "lesen/081-081.md"
+ }
+]
